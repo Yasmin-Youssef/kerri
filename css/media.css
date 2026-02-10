@@ -1,0 +1,7 @@
+@media screen and (max-width:786px) {
+    header section {
+        h1 {
+            font-size: 50px;
+        }
+    }
+}

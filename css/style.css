@@ -1,0 +1,480 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --h-font: "Montserrat", sans-serif;
+  --primary-font: "Nunito Sans", sans-serif;
+  --default-color: #fff;
+  --primary-color: #e65f78;
+  --bg-color: #f1f1f1;
+}
+
+.h-font {
+  font-size: var(--h-font);
+}
+
+.p-font {
+  font-family: var(--primary-font);
+}
+
+.primary-color {
+  color: var(--primary-color);
+}
+
+.bg-color {
+  background-color: var(--bg-color);
+}
+
+html {
+  scroll-padding: 110px;
+  scroll-behavior: smooth;
+}
+
+/* ############### Navbar Section ############# */
+nav {
+  navbar-brand {
+    font-size: 30px;
+    font-weight: 700;
+  }
+
+  .navbar-nav .nav-link span {
+    position: relative;
+  }
+
+  .navbar-nav .nav-link span::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    top: 110%;
+    left: 0;
+    background-color: var(--primary-color);
+    transition: all 0.5s;
+    -webkit-transition: all 0.5s;
+    -moz-transition: all 0.5s;
+    -ms-transition: all 0.5s;
+    -o-transition: all 0.5s;
+  }
+
+  .navbar-nav .nav-link.active span::after {
+    width: 100%;
+  }
+
+  .navbar-nav .nav-link.active {
+    color: var(--primary-color);
+  }
+
+  .nav-item a {
+    transition: all 0.5s;
+    -webkit-transition: all 0.5s;
+    -moz-transition: all 0.5s;
+    -ms-transition: all 0.5s;
+    -o-transition: all 0.5s;
+  }
+
+  .nav-item a:hover {
+    color: var(--primary-color);
+  }
+}
+
+/* #################### Header ###################### */
+header section {
+  h1 {
+    font-size: 65px;
+
+    &::after {
+      content: " ";
+      animation: header-animation 3s infinite alternate;
+      -webkit-animation: header-animation 3s infinite alternate;
+    }
+  }
+
+  background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+  url(../img/header-bg.jpg);
+  background-position: center center;
+  background-size: cover;
+  height: 100vh;
+
+  .py-33 {
+    padding-block: 33px;
+  }
+
+  .btn a {
+    color: var(--default-color);
+    transition: all 0.5s;
+    -webkit-transition: all 0.5s;
+    -moz-transition: all 0.5s;
+    -ms-transition: all 0.5s;
+    -o-transition: all 0.5s;
+  }
+
+  .btn a:hover {
+    background-color: var(--default-color);
+    color: black;
+  }
+
+  .btn-scrolling {
+    bottom: 20%;
+    animation: btn-scrolling 1s infinite alternate;
+    -webkit-animation: btn-scrolling 1s infinite alternate;
+  }
+
+  .btn-scrolling::after {
+    content: "";
+    position: absolute;
+    width: 5px;
+    height: 8px;
+    top: 45%;
+    left: 40%;
+    border-radius: 5px;
+    background-color: var(--default-color);
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+  }
+
+  .btn-spin {
+    z-index: 1;
+  }
+
+  .top-25 {
+    top: 25%
+  }
+}
+
+@keyframes header-animation {
+  0% {
+    content: "|";
+  }
+
+  3% {
+    content: "D|";
+  }
+
+  5% {
+    content: "De|";
+  }
+
+  7% {
+    content: "Dev|";
+  }
+
+  10% {
+    content: "Deve|";
+  }
+
+  13% {
+    content: "Devel|";
+  }
+
+  15% {
+    content: "Develo|";
+  }
+
+  17% {
+    content: "Develop|";
+  }
+
+  20% {
+    content: "Developm|";
+  }
+
+  24% {
+    content: "Developme|";
+  }
+
+  25% {
+    content: "Developmen|";
+  }
+
+  27% {
+    content: "Development|";
+  }
+
+  30% {
+    content: "Development|";
+  }
+
+  32% {
+    content: "Developmen|";
+  }
+
+  35% {
+    content: "Developme|";
+  }
+
+  37% {
+    content: "Develop|";
+  }
+
+  40% {
+    content: "Develo|";
+  }
+
+  42% {
+    content: "Devel|";
+  }
+
+  45% {
+    content: "Deve|";
+  }
+
+  47% {
+    content: "Dev|";
+  }
+
+  50% {
+    content: "De|";
+  }
+
+  52% {
+    content: "Des|";
+  }
+
+  55% {
+    content: "Desi|";
+  }
+
+  57% {
+    content: "Desig|";
+  }
+
+  60% {
+    content: "Design|";
+  }
+
+  62% {
+    content: "Designe|";
+  }
+
+  65% {
+    content: "Designer|";
+  }
+
+  67% {
+    content: "Designer|";
+  }
+
+  70% {
+    content: "Designe|";
+  }
+
+  72% {
+    content: "Design|";
+  }
+
+  75% {
+    content: "Desig|";
+  }
+
+  77% {
+    content: "Desi|";
+  }
+
+  80% {
+    content: "Des|";
+  }
+
+  82% {
+    content: "De|";
+  }
+
+  85% {
+    content: "Dev|";
+  }
+
+  87% {
+    content: "Deve|";
+  }
+
+  90% {
+    content: "Devel|";
+  }
+
+  92% {
+    content: "Develo|";
+  }
+
+  95% {
+    content: "Develop|";
+  }
+
+  97% {
+    content: "Develope|";
+  }
+
+  100% {
+    content: "Developer|";
+  }
+}
+
+@keyframes btn-scrolling {
+  0% {
+    bottom: 15%;
+  }
+
+  25% {
+    bottom: 20%;
+  }
+
+  50% {
+    bottom: 15%;
+  }
+
+  75% {
+    bottom: 20%;
+  }
+
+  100% {
+    bottom: 15%;
+  }
+
+}
+
+/* ############### Section ################ */
+/* Section One */
+section.one {
+  .icon i {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+  }
+
+  .icon i {
+    border: 1px solid rgba(128, 128, 128, 0.707) !important;
+    transition: all 0.5s;
+    -webkit-transition: all 0.5s;
+    -moz-transition: all 0.5s;
+    -ms-transition: all 0.5s;
+    -o-transition: all 0.5s;
+  }
+
+  .icon i:hover {
+    color: var(--primary-color);
+    border-color: var(--primary-color) !important;
+  }
+}
+
+/* Section Two */
+section.two {
+  .carousel-indicators [data-bs-target] {
+    background-color: var(--primary-color);
+    width: 40px;
+    height: 8px;
+    border-radius: 12px;
+    -webkit-border-radius: 12px;
+    -moz-border-radius: 12px;
+    -ms-border-radius: 12px;
+    -o-border-radius: 12px;
+  }
+
+  .carousel-indicators {
+    bottom: -30px;
+  }
+
+  .img {
+    width: 60px;
+    height: 60px;
+  }
+
+  svg {
+    width: 40px;
+    height: 40px;
+  }
+}
+
+/* Section Three */
+section.three {
+  .nav-pills .nav-link.active {
+    background-color: var(--primary-color);
+    color: var(--default-color) !important;
+  }
+
+  .img img {
+    transition: all 1s;
+    -webkit-transition: all 1s;
+    -moz-transition: all 1s;
+    -ms-transition: all 1s;
+    -o-transition: all 1s;
+  }
+
+  .inner:hover img {
+    transform: scale(1.3);
+    -webkit-transform: scale(1.3);
+    -moz-transform: scale(1.3);
+    -ms-transform: scale(1.3);
+    -o-transform: scale(1.3);
+  }
+
+  .layer {
+    inset: 0;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 1s;
+    -webkit-transition: all 1s;
+    -moz-transition: all 1s;
+    -ms-transition: all 1s;
+    -o-transition: all 1s;
+  }
+
+  .inner:hover .layer {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .caption {
+    transform: translateY(240%);
+    -webkit-transform: translateY(240%);
+    -moz-transform: translateY(240%);
+    -ms-transform: translateY(240%);
+    -o-transform: translateY(240%);
+    transition: all 1s;
+    -webkit-transition: all 1s;
+    -moz-transition: all 1s;
+    -ms-transition: all 1s;
+    -o-transition: all 1s;
+  }
+
+  .inner:hover .caption {
+    transform: translateY(0);
+    -webkit-transform: translateY(0);
+    -moz-transform: translateY(0);
+    -ms-transform: translateY(0);
+    -o-transform: translateY(0);
+  }
+}
+
+/* Section Five */
+section.five {
+
+  input:focus,
+  textarea:focus {
+    color: var(--primary-color);
+    box-shadow: none;
+    border: 3px solid var(--primary-color);
+  }
+
+  .btn {
+    background-color: var(--primary-color);
+  }
+
+  .btn:hover,
+  .btn:focus,
+  .btn:active {
+    background-color: var(--primary-color);
+    color: var(--default-color);
+    transform: none;
+    -moz-transform: none;
+    -ms-transform: none;
+    -o-transform: none;
+    -webkit-transform: none;
+  }
+}
